@@ -1,9 +1,10 @@
-# 릴리스 이력 — 최신 v3.3.0
+# 릴리스 이력 — 소스 v3.4.0
 
 각 항목의 첫 문장만 모았다. 전문(Added / Changed / Verified / Note)은 [`CHANGELOG.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/CHANGELOG.md), 릴리스 노트는 [GitHub Releases](https://github.com/chquandogong/Quetzalcoatl/releases).
 
 | 버전 | 날짜 | 한 줄 |
 | --- | --- | --- |
+| [v3.4.0](https://github.com/chquandogong/Quetzalcoatl/releases/tag/v3.4.0) | 2026-11-10 | 기존 기억·원문·실행 상태를 근거로 연결하는 다섯 원칙. |
 | [v3.3.0](https://github.com/chquandogong/Quetzalcoatl/releases/tag/v3.3.0) | 2026-10-27 | 검증표(기능 지도) 프로토콜 — 증거는 검사한 범위까지, 완료는 어느 상태인지, 외부 스킬의 권한 문구는 승인이 아니다. |
 | [v3.2.0](https://github.com/chquandogong/Quetzalcoatl/releases/tag/v3.2.0) | 2026-10-06 | 자립 자료 — 종합 보고서 · 발표 대본 · 요청 시 더빙/영상. |
 | [v3.1.0](https://github.com/chquandogong/Quetzalcoatl/releases/tag/v3.1.0) | 2026-10-06 | 산출물 3층 — 확인층 · 설명층 · 기계층. |
@@ -23,4 +24,4 @@
 
 ---
 
-> 이 페이지는 **생성물**이다(`scripts/build-wiki.py`, v3.3.0 기준). 정본은 [`SKILL.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/SKILL.md)·[`TEMPLATES.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/TEMPLATES.md)·[`CHANGELOG.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/CHANGELOG.md) — 고치려면 정본을 고친 뒤 다시 생성한다.
+> 이 페이지는 **생성물**이다(`scripts/build-wiki.py`, v3.4.0 기준). 정본은 [`SKILL.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/SKILL.md)·[`TEMPLATES.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/TEMPLATES.md)·[`CHANGELOG.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/CHANGELOG.md) — 고치려면 정본을 고친 뒤 다시 생성한다.
